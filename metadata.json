@@ -1,0 +1,8 @@
+{
+    "name": "WoLaiLe",
+    "creator": "LucDJ",
+    "description": "Volcaronite.exe",
+    "version": "1.0.1",
+    "entry": "index.js",
+    "requires": ["Vigilance", "PogData", "axios", "RenderLib", "BeaconBeam"]
+  }
